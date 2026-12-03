@@ -22,6 +22,48 @@
     },
     {
         "id": 1,
+        "start_time": 1796310000,
+        "team1": "البرازيل",
+        "team2": "المغرب",
+        "logo1": "https:\/\/mediayk.gemini.media\/img\/yallakora\/iosteams\/120\/2025\/10\/29\/brazil_square_icon_640 (1)2025_10_29_16_37.webp",
+        "logo1img": "brazil_square_icon_640 (1)2025_10_29_16_37.webp",
+        "logo2": "https:\/\/mediayk.gemini.media\/img\/yallakora\/iosteams\/120\/2025\/11\/9\/morocco_square_icon_2562025_11_9_22_5.webp",
+        "logo2img": "morocco_square_icon_2562025_11_9_22_5.webp",
+        "result1": "0",
+        "result2": "0",
+        "event_time": "06:00 PM",
+        "timer": "مباشــر",
+        "commentator": null,
+        "channel": "الكأس 1",
+        "ref": 934904235,
+        "match": 1464111716,
+        "league": "كأس العالم تحت 17 عاما",
+        "urlMatch": null,
+        "streamUrl": "XPOLA808SzJ4ZGRgYypMP0w\/d3lkeGVyPnN\/fUw\/Znl0dX89aGB8cWl1Ykw\/Znl0dX9jTD9icWdMP2J1dmNMP3h1cXRjTD99cXl+TD92cXxjdT59YCQyTQ=="
+    },
+    {
+        "id": 2,
+        "start_time": 1796310000,
+        "team1": "بترول أسيوط",
+        "team2": "المقاولون العرب",
+        "logo1": "https:\/\/mediayk.gemini.media\/img\/yallakora\/iosteams\/120\/2026\/8\/5\/381138136_829473065541495_2622633524029911606_n2026_8_5_23_33.webp",
+        "logo1img": "381138136_829473065541495_2622633524029911606_n2026_8_5_23_33.webp",
+        "logo2": "https:\/\/mediayk.gemini.media\/img\/yallakora\/iosteams\/120\/2018\/7\/24\/Almokawloon2018_7_24_13_31.jpg",
+        "logo2img": "Almokawloon2018_7_24_13_31.jpg",
+        "result1": "0",
+        "result2": "0",
+        "event_time": "06:00 PM",
+        "timer": "مباشــر",
+        "commentator": null,
+        "channel": "ON Sport MAX",
+        "ref": 3480788350,
+        "match": 2073585867,
+        "league": "كأس رابطة الأندية\t",
+        "urlMatch": null,
+        "streamUrl": "XPOLA808SzJ4ZGRgYypMP0w\/d3lkeGVyPnN\/fUw\/Znl0dX89aGB8cWl1Ykw\/Znl0dX9jTD9icWdMP2J1dmNMP3h1cXRjTD99cXl+TD92cXxjdT59YCQyTQ=="
+    },
+    {
+        "id": 3,
         "start_time": 1796320800,
         "team1": "طلائع الجيش",
         "team2": "الاتحاد السكندري",
@@ -42,7 +84,7 @@
         "streamUrl": "XPOLA808SzJ4ZGRgYypMP0w\/d3lkeGVyPnN\/fUw\/Znl0dX89aGB8cWl1Ykw\/Znl0dX9jTD9icWdMP2J1dmNMP3h1cXRjTD99cXl+TD92cXxjdT59YCQyTQ=="
     },
     {
-        "id": 2,
+        "id": 4,
         "start_time": 1796328000,
         "team1": "توتنهام هوتسبر",
         "team2": "فولهام",
@@ -63,28 +105,7 @@
         "streamUrl": "XPOLA808SzJ4ZGRgKkw\/TD90dXY+aXFzeX51fHlmdT5zf31MP3FgeUw\/c3hxfn51fEw\/ISQiJGxlY3ViPXF3dX5kLX97eGRkYEw\/JD4hIj4gbH5xfXUtSVEyPDJ4ZGRgKkw\/TD91KXYkISF1cj5\/ZGR\/fH97Pn51ZEw\/eWBkZkw\/SVRWQkdFQVhFW11eIkZMPyYhIiNMP3l+dHVoPn0jZShsfnF9dS1bXjJN"
     },
     {
-        "id": 3,
-        "start_time": 1796301000,
-        "team1": "المنصورة",
-        "team2": "السكة الحديد",
-        "logo1": "https:\/\/mediayk.gemini.media\/img\/yallakora\/iosteams\/120\/2018\/10\/9\/Mansoura2018_10_9_12_45.jpg",
-        "logo1img": "Mansoura2018_10_9_12_45.jpg",
-        "logo2": "https:\/\/mediayk.gemini.media\/img\/yallakora\/iosteams\/120\/2025\/12\/5\/el-sekka-el-hadid-sc-logo-png_seeklogo-6312502025_12_5_5_50.webp",
-        "logo2img": "el-sekka-el-hadid-sc-logo-png_seeklogo-6312502025_12_5_5_50.webp",
-        "result1": "2",
-        "result2": "2",
-        "event_time": "03:30 PM",
-        "timer": "انتهت",
-        "commentator": null,
-        "channel": "ON Sport PLUS",
-        "ref": 2457439353,
-        "match": 1735582513,
-        "league": "دوري القسم الثاني-أ",
-        "urlMatch": null,
-        "streamUrl": "XPOLA808SzJ4ZGRgYypMP0w\/d3lkeGVyPnN\/fUw\/Znl0dX89aGB8cWl1Ykw\/Znl0dX9jTD9icWdMP2J1dmNMP3h1cXRjTD99cXl+TD92cXxjdT59YCQyTQ=="
-    },
-    {
-        "id": 4,
+        "id": 5,
         "start_time": 1796301000,
         "team1": "فاركو",
         "team2": "الإسماعيلي",
@@ -105,7 +126,7 @@
         "streamUrl": "XPOLA808SzJ4ZGRgYypMP0w\/d3lkeGVyPnN\/fUw\/Znl0dX89aGB8cWl1Ykw\/Znl0dX9jTD9icWdMP2J1dmNMP3h1cXRjTD99cXl+TD92cXxjdT59YCQyTQ=="
     },
     {
-        "id": 5,
+        "id": 6,
         "start_time": 1796328000,
         "team1": "يوفنتوس",
         "team2": "ساسولو",
@@ -126,7 +147,7 @@
         "streamUrl": "XPOLA808SzJ4ZGRgYypMP0w\/d3lkeGVyPnN\/fUw\/Znl0dX89aGB8cWl1Ykw\/Znl0dX9jTD9icWdMP2J1dmNMP3h1cXRjTD99cXl+TD92cXxjdT59YCQyTQ=="
     },
     {
-        "id": 6,
+        "id": 7,
         "start_time": 1796308800,
         "team1": "الشباب",
         "team2": "الاتفـــــاق",
@@ -147,7 +168,7 @@
         "streamUrl": "XPOLA808SzJ4ZGRgYypMP0w\/d3lkeGVyPnN\/fUw\/Znl0dX89aGB8cWl1Ykw\/Znl0dX9jTD9icWdMP2J1dmNMP3h1cXRjTD99cXl+TD92cXxjdT59YCQyTQ=="
     },
     {
-        "id": 7,
+        "id": 8,
         "start_time": 1796311500,
         "team1": "الجــزيرة",
         "team2": "العين",
